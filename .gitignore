@@ -2,3 +2,9 @@
 /.PythonTinyMVC.vpp.lck
 /Python-petri.vpp.bak_*
 *__pycache__*
+
+# Environnement et IDE
+venv/
+.venv/
+.idea/
+.pytest_cache/
