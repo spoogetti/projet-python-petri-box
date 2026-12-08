@@ -2,6 +2,8 @@
 
 A virtual petri dish on a 200 × 200 grid where microbes are born, eat, move, reproduce by division, mutate and die, among static food sources. Made in 2021 for the Python course of my master's degree.
 
+**Blog article:** [My first experience with python](https://spoogetti.github.io/spageti-hugo-blog/posts/2021/7-July/my-first-experience-with-python/): the context of the project and how it was built.
+
 ![Simulation](docs/end-result.png)
 
 ## Highlights
